@@ -27,7 +27,7 @@ basic.showIcon(IconNames.Heart)
 let strip = neopixel.create(DigitalPin.P16, 4, NeoPixelMode.RGB)
 strip.setBrightness(30)
 strip.showColor(neopixel.colors(NeoPixelColors.Blue))
-告警門檻 = 32
+告警門檻 = 30
 let 告警狀態 = 0
 basic.forever(function () {
     basic.pause(500)
